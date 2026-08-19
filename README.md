@@ -1,3 +1,5 @@
+
+
 # 迷你网址导航NavSite (mini navigate site)
 - 公司的各种资源太多, 记不住? 这个软件将帮你大忙, 公司所有人员只需要打开这一个网站就可以清楚知道公司内部所有资源
 - 一款简单易用的公司内部官网
@@ -58,7 +60,7 @@ nohup /opt/nav-site/nav-site > /opt/nav-site/nav-site.out 2>&1 &
 - linux服务化 systemctl
 ```
 示例脚本仅适用于centos7/8, 其它系统请参考
-# 复制conf目录下的nav-site-server-centos7-8.service至并命名为/etc/systemd/system/nav-site.service
+# 复制conf目录下的nav-site.service至并命名为/etc/systemd/system/nav-site.service
 cp /opt/nav-site/conf/nav-site.service /etc/systemd/system/nav-site.service
 
 # 重新载入配置
